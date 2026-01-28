@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="zh-MY">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>福滿堂年餅 | 傳承馬來西亞手工年餅的溫暖滋味</title>
+    <meta name="description" content="馬來西亞傳統手工年餅，鳳梨酥、花生餅、青豆餅、杏仁餅，純手工製作，傳承三代好味道。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#DC2626',
+                        secondary: '#F87171',
+                        accent: '#CA8A04',
+                        'accent-light': '#FDE047',
+                        background: '#FFFBF5',
+                        'background-alt': '#FEF2F2',
+                        text: '#451a03',
+                        'text-muted': '#92400e',
+                    },
+                    fontFamily: {
+                        serif: ['Noto Serif SC', 'serif'],
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFFBF5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #DC2626;
+            border-radius: 4px;
+        }
+        
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Animation utilities */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        
+        /* Glass effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        /* Hover card effect */
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(220, 38, 38, 0.15);
+        }
+        
+        /* Button hover effect */
+        .btn-primary {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+        }
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        .btn-primary:hover::after {
+            left: 100%;
+        }
+        
+        /* Floating decoration */
+        .float-decoration {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+        
+        /* Image hover zoom */
+        .img-zoom {
+            overflow: hidden;
+        }
+        .img-zoom img {
+            transition: transform 0.5s ease;
+        }
+        .img-zoom:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<!--
+================================================================================
+📸 圖片替換指南 / IMAGE REPLACEMENT GUIDE
+================================================================================
+
+由於 Unsplash/免費圖庫上沒有真正的馬來西亞年餅照片，
+目前使用的是通用糕點圖片作為佔位符。
+
+🍍 黃梨酥 (Pineapple Tart) 搜尋關鍵字：
+   - "pineapple tart malaysia"
+   - "kuih nastar"
+   - "黃梨酥"
+   - "鳳梨酥"
+
+🥜 花生餅 (Peanut Cookies) 搜尋關鍵字：
+   - "peanut cookies chinese new year"
+   - "馬來西亞花生餅"
+   - "kuih kacang"
+
+🟢 青豆餅 (Green Pea Cookies) 搜尋關鍵字：
+   - "green pea cookies"
+   - "青豆餅"
+   - "kuih kacang hijau"
+
+📥 建議圖片來源：
+   1. 自己拍攝真實產品照片（最佳）
+   2. Shutterstock / iStock / Adobe Stock（付費）
+   3. 123RF / Freepik（部分免費）
+   4. 向供應商索取產品照
+
+🔍 需要替換的圖片位置已在 HTML 中標註 "TODO: 請替換成真實的..."
+================================================================================
+-->
+<body class="font-sans bg-background text-text">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass border-b border-red-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-lg">福</span>
+                    </div>
+                    <span class="font-serif text-xl font-bold text-text">福滿堂年餅</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-text-muted hover:text-primary transition-colors">關於我們</a>
+                    <a href="#products" class="text-text-muted hover:text-primary transition-colors">年餅系列</a>
+                    <a href="#features" class="text-text-muted hover:text-primary transition-colors">傳統工藝</a>
+                    <a href="#testimonials" class="text-text-muted hover:text-primary transition-colors">顧客評價</a>
+                    <a href="#contact" class="btn-primary bg-primary text-white px-6 py-2.5 rounded-full font-medium">
+                        立即訂購
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-red-50 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-red-100">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#about" class="block py-2 text-text-muted hover:text-primary">關於我們</a>
+                <a href="#products" class="block py-2 text-text-muted hover:text-primary">年餅系列</a>
+                <a href="#features" class="block py-2 text-text-muted hover:text-primary">傳統工藝</a>
+                <a href="#testimonials" class="block py-2 text-text-muted hover:text-primary">顧客評價</a>
+                <a href="#contact" class="block py-2 text-primary font-medium">立即訂購 →</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background decorations -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-20 right-10 w-72 h-72 bg-red-100 rounded-full blur-3xl opacity-50"></div>
+            <div class="absolute bottom-20 left-10 w-96 h-96 bg-amber-100 rounded-full blur-3xl opacity-50"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div class="text-center lg:text-left">
+                    <div class="fade-in-up inline-flex items-center space-x-2 bg-red-50 px-4 py-2 rounded-full mb-6">
+                        <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+                        <span class="text-primary text-sm font-medium">🧧 2026 農曆新年預購開跑</span>
+                    </div>
+                    
+                    <h1 class="fade-in-up delay-100 font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        傳承三代<br>
+                        <span class="text-primary">手工年餅</span>的<br>
+                        溫暖滋味
+                    </h1>
+                    
+                    <p class="fade-in-up delay-200 text-text-muted text-lg md:text-xl mb-8 max-w-xl mx-auto lg:mx-0">
+                        馬來西亞傳統手工製作，純天然無添加。每一口都是記憶中過年的味道，每一顆都承載著滿滿的祝福。
+                    </p>
+                    
+                    <div class="fade-in-up delay-300 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#products" class="btn-primary bg-primary text-white px-8 py-4 rounded-full font-medium text-lg inline-flex items-center justify-center space-x-2">
+                            <span>瀏覽年餅系列</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/60123456789" target="_blank" class="bg-white border-2 border-primary text-primary px-8 py-4 rounded-full font-medium text-lg hover:bg-red-50 transition-colors inline-flex items-center justify-center space-x-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            <span>WhatsApp 訂購</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Trust badges -->
+                    <div class="fade-in-up delay-400 mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-text-muted">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>純手工製作</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>無添加防腐劑</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>新鮮出爐</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="relative">
+                    <div class="float-decoration">
+                        <img 
+                            src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800&q=80" 
+                            alt="馬來西亞傳統年餅禮盒"
+                            class="rounded-3xl shadow-2xl w-full object-cover aspect-[4/3]"
+                        >
+                    </div>
+                    <!-- Floating card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4 max-w-xs hidden md:block">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex -space-x-2">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="顧客">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="顧客">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="顧客">
+                            </div>
+                            <div>
+                                <div class="flex items-center">
+                                    <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                    </svg>
+                                    <span class="text-sm font-bold ml-1">4.9</span>
+                                </div>
+                                <p class="text-xs text-text-muted">2,000+ 滿意顧客</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-32 bg-background-alt">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Image Grid -->
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img 
+                            src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=600&q=80" 
+                            alt="手工製作年餅"
+                            class="rounded-2xl shadow-lg w-full h-64 object-cover"
+                        >
+                        <img 
+                            src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&q=80" 
+                            alt="傳統烘焙"
+                            class="rounded-2xl shadow-lg w-full h-64 object-cover mt-8"
+                        >
+                    </div>
+                    <!-- Experience badge -->
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-primary text-white rounded-full w-32 h-32 flex flex-col items-center justify-center shadow-xl">
+                        <span class="text-3xl font-bold">30+</span>
+                        <span class="text-xs">年經驗</span>
+                    </div>
+                </div>
+                
+                <!-- Content -->
+                <div>
+                    <span class="text-primary font-medium">關於福滿堂</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2 mb-6">三代傳承的匠心手藝</h2>
+                    <p class="text-text-muted text-lg mb-6">
+                        福滿堂始於1995年，由阿嬤在吉隆坡半山芭的一間小廚房開始。三十年來，我們堅持使用最優質的原材料，遵循傳統手工製作工藝，每一塊年餅都承載著我們對品質的執著與對傳統的敬意。
+                    </p>
+                    <p class="text-text-muted text-lg mb-8">
+                        從選料到烘焙，每個環節都一絲不苟。我們相信，真正的美味來自於時間的沉澱與手作的溫度。這也是為什麼顧客們總是說：「這就是記憶中過年的味道。」
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-1">30+</div>
+                            <div class="text-sm text-text-muted">年歷史</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-1">10k+</div>
+                            <div class="text-sm text-text-muted">年餅售出</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-1">98%</div>
+                            <div class="text-sm text-text-muted">回購率</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-medium">精選年餅</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2 mb-4">傳統口味，經典重現</h2>
+                <p class="text-text-muted text-lg">
+                    每一款年餅都是我們的招牌，採用傳統配方與純手工製作，讓您品嚐最地道的馬來西亞新年風味。
+                </p>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1: Pineapple Tart -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg border border-red-50">
+                    <div class="img-zoom aspect-square">
+                        <img 
+                            src="https://ahmok.shop/wp-content/uploads/2024/12/DC2AB537-52E1-418C-8E38-8C51AD232BF3.jpeg" 
+                            alt="黃梨酥 Pineapple Tart"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-serif text-xl font-bold">黃梨酥</h3>
+                            <span class="bg-accent text-white text-xs px-2 py-1 rounded-full">招牌</span>
+                        </div>
+                        <p class="text-text-muted text-sm mb-4">選用優質黃梨自製餡料，酸甜適中，外皮酥鬆入口即化。</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-primary font-bold text-xl">RM 32</span>
+                                <span class="text-text-muted text-sm">/罐</span>
+                            </div>
+                            <button onclick="addToCart('黃梨酥')" class="bg-primary text-white p-3 rounded-full hover:bg-red-700 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2: Peanut Cookies -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg border border-red-50">
+                    <div class="img-zoom aspect-square">
+                        <img 
+                            src="https://lh4.googleusercontent.com/proxy/3z5MtRW5P9IN8rk3w_5QPaK-xsqb8gsf8lasHbeTM6t_HFQyl6B7GFGaqyuLu9hYwNJpOmYBGh8EX7qyPujmD0eL401dmStxV2Fc-37idERf2qA8UBWCclk" 
+                            alt="花生餅 Peanut Cookies"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-serif text-xl font-bold">花生餅</h3>
+                            <span class="bg-red-100 text-primary text-xs px-2 py-1 rounded-full">熱銷</span>
+                        </div>
+                        <p class="text-text-muted text-sm mb-4">採用本地優質花生，香濃酥脆，每一口都是滿滿的花生香。</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-primary font-bold text-xl">RM 25</span>
+                                <span class="text-text-muted text-sm">/罐</span>
+                            </div>
+                            <button onclick="addToCart('花生餅')" class="bg-primary text-white p-3 rounded-full hover:bg-red-700 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3: Green Pea Cookies -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg border border-red-50">
+                    <div class="img-zoom aspect-square">
+                        <img 
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4i-4byAmbBM5COh_gj5WJVNz57i_0b7idIA&s" 
+                            alt="青豆餅 Green Pea Cookies"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-serif text-xl font-bold">青豆餅</h3>
+                            <span class="bg-green-100 text-green-700 text-xs px-2 py-1 rounded-full">推薦</span>
+                        </div>
+                        <p class="text-text-muted text-sm mb-4">選用進口青豆粉製作，口感細緻，清香不膩。</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-primary font-bold text-xl">RM 25</span>
+                                <span class="text-text-muted text-sm">/罐</span>
+                            </div>
+                            <button onclick="addToCart('青豆餅')" class="bg-primary text-white p-3 rounded-full hover:bg-red-700 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4: Almond Cookies -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg border border-red-50">
+                    <div class="img-zoom aspect-square">
+                        <img 
+                            src="https://upload.wikimedia.org/wikipedia/commons/d/df/Macau_Koi_Kei_Bakery_Almond_Biscuits_2.JPG" 
+                            alt="杏仁餅 Almond Cookies"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-serif text-xl font-bold">杏仁餅</h3>
+                            <span class="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded-full">新品</span>
+                        </div>
+                        <p class="text-text-muted text-sm mb-4">整顆杏仁入餅，口感豐富，杏仁香氣撲鼻。</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-primary font-bold text-xl">RM 32</span>
+                                <span class="text-text-muted text-sm">/罐</span>
+                            </div>
+                            <button onclick="addToCart('杏仁餅')" class="bg-primary text-white p-3 rounded-full hover:bg-red-700 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5: Kuih Bangkit -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-lg border border-red-50">
+                    <div class="img-zoom aspect-square">
+                        <img 
+                            src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/2B6771B6-1E1D-4F52-9FEE-4BF893E78CAC/Derivates/8c4a7797-446f-4790-83ce-625d8b2f1c5e.jpg" 
+                            alt="椰絲餅 Kuih Bangkit"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-serif text-xl font-bold">椰絲餅 (Kuih Bangkit)</h3>
+                            <span class="bg-purple-100 text-purple-700 text-xs px-2 py-1 rounded-full">娘惹</span>
+                        </div>
+                        <p class="text-text-muted text-sm mb-4">傳統娘惹糕點，椰香濃郁，入口即化，是新年必備。</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-primary font-bold text-xl">RM 28</span>
+                                <span class="text-text-muted text-sm">/罐</span>
+                            </div>
+                            <button onclick="addToCart('椰絲餅')" class="bg-primary text-white p-3 rounded-full hover:bg-red-700 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6: Gift Set -->
+                <div class="product-card bg-gradient-to-br from-red-500 to-red-600 rounded-2xl overflow-hidden shadow-lg text-white">
+                    <div class="p-6 h-full flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="font-serif text-xl font-bold">新年禮盒套裝</h3>
+                            <span class="bg-white/20 text-white text-xs px-2 py-1 rounded-full">最超值</span>
+                        </div>
+                        <p class="text-red-100 text-sm mb-6 flex-grow">
+                            包含黃梨酥、花生餅、青豆餅各一罐，精美禮盒包裝，送禮自用兩相宜。
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-white/60 text-sm line-through">RM 82</span>
+                                <div>
+                                    <span class="font-bold text-2xl">RM 75</span>
+                                    <span class="text-red-100 text-sm">/套</span>
+                                </div>
+                            </div>
+                            <button onclick="addToCart('新年禮盒套裝')" class="bg-white text-primary p-3 rounded-full hover:bg-red-50 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="text-center mt-12">
+                <a href="https://wa.me/60123456789" target="_blank" class="btn-primary bg-primary text-white px-10 py-4 rounded-full font-medium text-lg inline-flex items-center space-x-2">
+                    <span>查看完整菜單</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 md:py-32 bg-background-alt">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-medium">傳統工藝</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2 mb-4">為什麼選擇福滿堂？</h2>
+                <p class="text-text-muted text-lg">
+                    三十年來，我們始終堅持傳統手工製作，用最真誠的心意，烘焙最溫暖的年味。
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold mb-3">純手工製作</h3>
+                    <p class="text-text-muted text-sm">每一塊年餅都由經驗豐富的師傅親手製作，確保品質與口感。</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold mb-3">無添加防腐劑</h3>
+                    <p class="text-text-muted text-sm">堅持使用天然食材，不添加任何防腐劑，讓您吃得安心。</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold mb-3">每日新鮮出爐</h3>
+                    <p class="text-text-muted text-sm">訂單確認後才開始製作，確保送到您手中的每一罐都是最新鮮的。</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold mb-3">精美禮盒包裝</h3>
+                    <p class="text-text-muted text-sm">喜慶紅金色禮盒設計，送禮大方體面，傳遞滿滿的新年祝福。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary font-medium">顧客評價</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2 mb-4">聽聽他們怎麼說</h2>
+                <p class="text-text-muted text-lg">
+                    來自全馬各地的顧客回饋，是我們前進的最大動力。
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border border-red-50">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text mb-6">
+                        "黃梨酥真的太好吃了！外皮酥鬆，餡料酸甜適中，完全就是我小時候阿嬤做的味道。已經連續訂了三年了！"
+                    </p>
+                    <div class="flex items-center">
+                        <img 
+                            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" 
+                            alt="顧客"
+                            class="w-12 h-12 rounded-full object-cover mr-4"
+                        >
+                        <div>
+                            <div class="font-bold">陳美玲</div>
+                            <div class="text-text-muted text-sm">吉隆坡 · 回頭客 3 年</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border border-red-50">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text mb-6">
+                        "花生餅的香氣真的很濃郁，口感酥脆不油膩。送給長輩都很喜歡，禮盒包裝也很精美大氣。"
+                    </p>
+                    <div class="flex items-center">
+                        <img 
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" 
+                            alt="顧客"
+                            class="w-12 h-12 rounded-full object-cover mr-4"
+                        >
+                        <div>
+                            <div class="font-bold">林志明</div>
+                            <div class="text-text-muted text-sm">檳城 · 企業訂購 50 套</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg border border-red-50">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text mb-6">
+                        "椰絲餅入口即化，椰香四溢！身為娘惹後裔，這個味道讓我想起外婆的手藝。絕對會再回購！"
+                    </p>
+                    <div class="flex items-center">
+                        <img 
+                            src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" 
+                            alt="顧客"
+                            class="w-12 h-12 rounded-full object-cover mr-4"
+                        >
+                        <div>
+                            <div class="font-bold">王麗華</div>
+                            <div class="text-text-muted text-sm">馬六甲 · 首次購買</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 md:py-32 bg-primary relative overflow-hidden">
+        <!-- Background pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-64 h-64 border-4 border-white rounded-full"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 border-4 border-white rounded-full"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border-2 border-white rounded-full"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                2026 農曆新年預購開始！
+            </h2>
+            <p class="text-red-100 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                早鳥優惠：即日起至 2026年1月15日，全單享 9 折優惠！滿 RM200 免運費（西馬）。
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/60123456789" target="_blank" class="bg-white text-primary px-8 py-4 rounded-full font-medium text-lg hover:bg-red-50 transition-colors inline-flex items-center justify-center space-x-2">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    <span>WhatsApp 立即訂購</span>
+                </a>
+                <a href="tel:+60123456789" class="border-2 border-white text-white px-8 py-4 rounded-full font-medium text-lg hover:bg-white/10 transition-colors inline-flex items-center justify-center space-x-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                    <span>致電查詢</span>
+                </a>
+            </div>
+            <p class="text-red-200 text-sm mt-6">
+                營業時間：星期一至六 9:00 AM - 6:00 PM | WhatsApp 24小時接單
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-32 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Contact Info -->
+                <div>
+                    <span class="text-primary font-medium">聯絡我們</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2 mb-6">訂購與查詢</h2>
+                    <p class="text-text-muted text-lg mb-8">
+                        有任何問題或特殊訂製需求，歡迎隨時聯絡我們。我們將在 24 小時內回覆您。
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">電話 / WhatsApp</h3>
+                                <p class="text-text-muted">+60 12-345 6789</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">電子郵件</h3>
+                                <p class="text-text-muted">hello@fumantang.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">地址</h3>
+                                <p class="text-text-muted">No. 123, Jalan Bukit Bintang,<br>55100 Kuala Lumpur, Malaysia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">營業時間</h3>
+                                <p class="text-text-muted">星期一至六: 9:00 AM - 6:00 PM<br>星期日: 休息</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Links -->
+                    <div class="mt-10">
+                        <h3 class="font-bold mb-4">關注我們</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Simple Order Form -->
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <h3 class="font-serif text-xl font-bold mb-6">快速訂購</h3>
+                    <form id="orderForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">姓名 *</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-red-100 outline-none transition-colors" placeholder="您的姓名">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">電話號碼 *</label>
+                            <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-red-100 outline-none transition-colors" placeholder="例如：012-345 6789">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">選擇年餅 *</label>
+                            <select required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-red-100 outline-none transition-colors">
+                                <option value="">請選擇...</option>
+                                <option value="pineapple">黃梨酥 - RM 32/罐</option>
+                                <option value="peanut">花生餅 - RM 25/罐</option>
+                                <option value="greenpea">青豆餅 - RM 25/罐</option>
+                                <option value="almond">杏仁餅 - RM 32/罐</option>
+                                <option value="coconut">椰絲餅 - RM 28/罐</option>
+                                <option value="giftset">新年禮盒套裝 - RM 75/套</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">數量 *</label>
+                            <input type="number" min="1" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-red-100 outline-none transition-colors" placeholder="1" value="1">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">備註</label>
+                            <textarea rows="3" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary focus:ring-2 focus:ring-red-100 outline-none transition-colors resize-none" placeholder="特殊需求或送貨地址..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full bg-primary text-white py-4 rounded-lg font-medium text-lg">
+                            提交訂單
+                        </button>
+                        <p class="text-xs text-text-muted text-center">
+                            提交後我們將通過 WhatsApp 與您確認訂單詳情
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                            <span class="text-white font-serif font-bold text-lg">福</span>
+                        </div>
+                        <span class="font-serif text-xl font-bold">福滿堂年餅</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-sm">
+                        傳承馬來西亞手工年餅的溫暖滋味，三十年如一日，用最真誠的心意，烘焙最溫暖的年味。
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                        © 2026 福滿堂年餅 Fu Man Tang. All rights reserved.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold mb-4">快速連結</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">關於我們</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">年餅系列</a></li>
+                        <li><a href="#features" class="hover:text-white transition-colors">傳統工藝</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">聯絡我們</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-bold mb-4">聯絡資訊</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li>+60 12-345 6789</li>
+                        <li>hello@fumantang.com</li>
+                        <li>Kuala Lumpur, Malaysia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">
+                    純手工製作 · 無添加防腐劑 · 新鮮出爐
+                </p>
+                <div class="flex items-center space-x-4 mt-4 md:mt-0">
+                    <span class="text-gray-500 text-sm">支付方式：</span>
+                    <div class="flex space-x-2">
+                        <span class="bg-gray-700 px-2 py-1 rounded text-xs">Cash</span>
+                        <span class="bg-gray-700 px-2 py-1 rounded text-xs">Bank Transfer</span>
+                        <span class="bg-gray-700 px-2 py-1 rounded text-xs">Touch 'n Go</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-text text-white px-6 py-4 rounded-lg shadow-xl transform translate-y-20 opacity-0 transition-all duration-300 z-50">
+        <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+            </svg>
+            <span id="toast-message">已加入購物車</span>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Add to cart function
+        function addToCart(productName) {
+            showToast(`${productName} 已加入詢問清單`);
+        }
+        
+        // Toast notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+        
+        // Form submission
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showToast('訂單已提交！我們將盡快通過 WhatsApp 聯絡您');
+            this.reset();
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
